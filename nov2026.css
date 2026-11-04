@@ -1,3 +1,40 @@
+:root {
+  color-scheme: light dark;
+}
+
+@media(prefers-color-scheme: dark) {
+  body {
+    background-color: #1e1e1e;
+    color: white;
+  }
+  
+  a {
+    color: #9e9ef8;
+    
+    &:visited {
+      color: #caaeeb
+    }
+  }
+  
+  div.contact {
+    .email p {
+      color: white;
+    }
+    
+    .email img {
+      filter: invert();
+    }
+    
+    .linkedin img, .github img {
+      filter: brightness(0) invert(); // darkness to black, invert to white
+    }
+  }
+  
+  div.whats_new {
+    border-color: white !important;
+  }
+}
+
 body {
     font-family: "Helvetica", sans-serif;
     line-height: 1.5;
